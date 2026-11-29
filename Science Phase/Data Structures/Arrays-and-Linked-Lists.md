@@ -4,6 +4,8 @@ Study notes for the **Arrays & Linked Lists** session (C++). Prepared by Hamdy.
 
 📑 **Slides:** [Open the presentation](PASTE_VIEW_LINK_HERE)
 
+🎬 **Session Recording:** [Watch on Google Drive](https://drive.google.com/drive/folders/1vJ7C_h3K4frnkOn7C605zcLmtnm2lfQy?usp=sharing)
+
 ## Contents
 
 - [Part 1: Introduction to Data Structures](#part-1-introduction-to-data-structures)
