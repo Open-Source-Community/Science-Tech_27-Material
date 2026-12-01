@@ -1,5 +1,3 @@
-[Canva Templates](https://www.canva.com/design/DAHcebduxmY/mCxJ8e1x1asgd0z-kqIF1Q/edit)
-
 # Part 1 — Designing Class Structures: Abstraction, Inheritance, Interfaces, Composition & Class Relationships
 
 > **Science & Technology Committee — Software Engineering Bootcamp Track**
