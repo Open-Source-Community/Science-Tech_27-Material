@@ -1,6 +1,6 @@
 # Stacks & Queues
 
-Study notes for the **Stacks & Queues (Array Implementation)** session (C++). Prepared by Hamdy.
+Study notes for the **Stacks & Queues (Array Implementation)** session (C++).
 
 📑 **Slides:** [Open the presentation](https://canva.link/or32yxkfm6xx55z)
 
