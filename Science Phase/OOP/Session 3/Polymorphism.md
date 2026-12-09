@@ -4,7 +4,10 @@
 Session 03 — Week 3: Abstraction, Inheritance & Polymorphism
 Software Engineering Bootcamp Track · Object-Oriented Programming in C# / .NET · Beginner to Intermediate
 
+
 ---
+
+**Canva Slide Link:** https://canva.link/k0dxqki24nex5jn
 
 ## Agenda
 
